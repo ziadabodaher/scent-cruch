@@ -1,0 +1,1 @@
+V12 partial test build from V11. Countdown and timed expiry auto-restart; themed countdown badge; score target guidance when other objectives remain; shuffle preserves special/key/bomb pieces; bounded board generation. Existing irregular boards, barriers and laser retained. New smart targeting and full celebration not implemented. Browser/mobile acceptance pending.
